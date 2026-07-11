@@ -160,7 +160,7 @@ Several key business measures were created using DAX:
 ### Page 1: Overview Dashboard
 *Provides a high-level summary of the company's performance metrics.*
 
-![alt text](<Screenshot 2026-07-12 000201-1.png>)
+![alt text](<Screenshot 2026-07-12 000201.png>)
 
 *   **KPI Cards**: Displays `Total Sales`, `Total Profit`, `Profit Margin`, and `Total Quantity`. Each card also dynamically outputs the **Previous Year**, **YoY Difference**, and **YoY %** metrics.
 *   **Sales by Market Over Time**: A detailed trend area chart showing quarterly sales across global markets (*Africa*, *Asia Pacific*, *Europe*, *LATAM*, and *USCA*).
