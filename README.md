@@ -160,7 +160,7 @@ Several key business measures were created using DAX:
 ### Page 1: Overview Dashboard
 *Provides a high-level summary of the company's performance metrics.*
 
-![Overview Dashboard](assets/overview.png)
+![alt text](<Screenshot 2026-07-12 000201-1.png>)
 
 *   **KPI Cards**: Displays `Total Sales`, `Total Profit`, `Profit Margin`, and `Total Quantity`. Each card also dynamically outputs the **Previous Year**, **YoY Difference**, and **YoY %** metrics.
 *   **Sales by Market Over Time**: A detailed trend area chart showing quarterly sales across global markets (*Africa*, *Asia Pacific*, *Europe*, *LATAM*, and *USCA*).
@@ -172,7 +172,7 @@ Several key business measures were created using DAX:
 ### Page 2: Market Dashboard
 *Deep geographical and market breakdown of sales performance.*
 
-![Market Dashboard](assets/market.png)
+![alt text](<Screenshot 2026-07-12 000225.png>)
 
 *   **Customer Distribution Map**: Interactive visual using coordinates (`Latitude` and `Longitude`) to show customer presence.
 *   **Sales by Market**: Evaluates and compares sales across global markets.
@@ -184,7 +184,7 @@ Several key business measures were created using DAX:
 ### Page 3: Product & Customer Dashboard
 *Detailed tracking of products, customers, and discount impact.*
 
-![Product & Customer Dashboard](assets/product_customers.png)
+![alt text](<Screenshot 2026-07-12 000235.png>)
 
 *   **Customer/Order KPIs**: Displays `No of Customers`, `No of Orders`, `Average Order Value`, and `Average Discount`.
 *   **Sales & Profit by Segment**: Compares behavior across customer segments (*Corporate*, *Consumer*, *Self-Employed*).
